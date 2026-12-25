@@ -1,0 +1,21 @@
+{
+  "name": "infall-fifty",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "node scripts/check.cjs",
+    "export": "vite build && node scripts/export.cjs"
+  },
+  "dependencies": {
+    "lil-gui": "^0.21.0",
+    "mediabunny": "^1.66.8"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  }
+}
